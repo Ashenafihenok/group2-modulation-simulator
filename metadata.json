@@ -1,0 +1,8 @@
+{
+  "name": "Digital Modulation Lab",
+  "description": "Interactive Monte Carlo AWGN digital modulation simulator comparing BPSK, QPSK, 8-PSK, 16-QAM, and 4-PAM with Gray mapping, theory curves, spectrum cost analysis, and a dedicated BPSK vs 8-PSK mission study.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
